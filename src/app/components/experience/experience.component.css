@@ -1,0 +1,207 @@
+/* ================================
+   PAGE
+================================ */
+
+.experience-page {
+  padding: 80px 16px;
+  background: var(--bg-primary);
+  transition: background 0.3s ease;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 60px;
+  color: var(--text-primary);
+}
+
+/* ================================
+   TIMELINE
+================================ */
+
+.timeline {
+  position: relative;
+  max-width: 900px;
+  margin: auto;
+  padding-left: 40px;
+}
+
+/* Main vertical line */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 12px;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: var(--border-color);
+  border-radius: 2px;
+}
+
+/* ================================
+   TIMELINE ITEM
+================================ */
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 60px;
+}
+
+/* Dot */
+.timeline-dot {
+  position: absolute;
+  left: 2px;
+  top: 32px;
+  width: 18px;
+  height: 18px;
+  background: var(--bg-primary);
+  border: 4px solid var(--accent);
+  border-radius: 50%;
+  z-index: 2;
+}
+
+/* ================================
+   CARD
+================================ */
+
+.timeline-card {
+  background: var(--bg-card);
+  padding: 28px;
+  border-radius: 14px;
+  margin-left: 40px;
+  border-left: 6px solid var(--accent);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.dark-theme .timeline-card {
+  box-shadow: 0 14px 36px rgba(0,0,0,0.55);
+}
+
+.timeline-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================
+   TEXT
+================================ */
+
+.timeline-card h3 {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 6px;
+}
+
+.period {
+  color: var(--accent);
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.company {
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+/* ================================
+   POINTS
+================================ */
+
+.points {
+  padding-left: 18px;
+  margin-bottom: 16px;
+}
+
+.points li {
+  margin-bottom: 8px;
+  line-height: 1.6;
+  color: var(--text-secondary);
+}
+
+/* ================================
+   TECH STACK
+================================ */
+
+.tech-stack {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+mat-chip {
+  font-size: 12px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-weight: 500;
+  border: 1px solid var(--border-color);
+}
+
+/* ================================
+   THEMES (ACCENTS)
+================================ */
+
+/* GREEN – NetXcell (Present) */
+.theme-green {
+  --accent: #16a34a;
+}
+
+/* YELLOW – Astral */
+.theme-yellow {
+  --accent: #f59e0b;
+}
+
+/* DARK – Shriram */
+.theme-dark {
+  --accent: #43506c;
+}
+.theme-dark {
+  --accent: #111827;
+}
+
+.theme-muted {
+  --accent: #9ca3af;
+}
+
+
+
+.dark-theme .theme-dark {
+  --accent: #9ca3af;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+  .timeline {
+    padding-left: 24px;
+  }
+
+  .timeline-card {
+    margin-left: 24px;
+  }
+}
+
+.project-highlight {
+  margin-top: 14px;
+}
+
+.project-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+}
+
+.project-chip {
+  font-weight: 600;
+  font-size: 12px;
+}
+

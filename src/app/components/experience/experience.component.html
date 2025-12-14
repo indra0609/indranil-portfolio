@@ -1,0 +1,70 @@
+<section class="experience-page">
+
+  <!-- 🔹 Dynamic title -->
+  <h2 class="page-title">
+    Work Experience ({{ totalExperience }})
+  </h2>
+
+  <div class="timeline">
+
+    <div
+      class="timeline-item"
+      *ngFor="let exp of experiences"
+      [ngClass]="'theme-' + exp.theme">
+
+      <!-- Timeline Dot -->
+      <span class="timeline-dot"></span>
+
+      <!-- Experience Card -->
+      <div class="timeline-card">
+
+        <h3>{{ exp.role }}</h3>
+
+        <p class="period">{{ exp.period }}</p>
+
+        <p class="company">
+          <a
+            [href]="exp.companyUrl"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="company-link">
+            {{ exp.company }}
+          </a>
+
+          <span *ngIf="exp.client">
+            (Client – {{ exp.client }})
+          </span>
+        </p>
+
+        <!-- Key Points -->
+        <ul class="points">
+          <li *ngFor="let p of exp.points">{{ p }}</li>
+        </ul>
+
+        <!-- Highlighted Projects -->
+        <div class="project-highlight" *ngIf="exp.projects?.length">
+          <span class="project-label">Key Projects:</span>
+
+          <mat-chip-listbox>
+            <mat-chip
+              *ngFor="let project of exp.projects"
+              color="primary"
+              selected>
+              {{ project }}
+            </mat-chip>
+          </mat-chip-listbox>
+        </div>
+
+        <!-- Tech Stack -->
+        <mat-chip-listbox class="tech-stack">
+          <mat-chip *ngFor="let t of exp.tech">
+            {{ t }}
+          </mat-chip>
+        </mat-chip-listbox>
+
+      </div>
+    </div>
+
+  </div>
+
+</section>

@@ -1,0 +1,157 @@
+/* ================================
+   PAGE
+================================ */
+
+.contact-page {
+  padding: 90px 0;
+  background: var(--bg-primary);
+  transition: background 0.3s ease;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.page-subtitle {
+  text-align: center;
+  color: var(--text-secondary);
+  margin-bottom: 60px;
+}
+
+/* ================================
+   INFO BOX
+================================ */
+
+.info-box {
+  padding: 20px;
+}
+
+.info-box mat-icon {
+  font-size: 25px;
+  color: var(--accent);
+}
+
+.info-box h4 {
+  margin-top: 12px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.info-box p {
+  color: var(--text-secondary);
+}
+
+/* ================================
+   CARD
+================================ */
+
+.contact-card {
+  background: var(--bg-card);
+  border-radius: 20px;
+  padding: 45px;
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.dark-theme .contact-card {
+  box-shadow: 0 22px 55px rgba(0, 0, 0, 0.55);
+}
+
+.contact-card:hover {
+  transform: translateY(-4px);
+}
+
+/* ================================
+   FORM
+================================ */
+
+.form-group label {
+  font-weight: 600;
+  margin-top: 16px;
+  color: var(--text-primary);
+}
+
+.form-control {
+  border-radius: 10px;
+  padding: 12px 14px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-control::placeholder {
+  color: var(--text-secondary);
+}
+
+.form-control:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+  background: var(--bg-secondary);
+}
+
+.message-box {
+  height: 150px;
+}
+
+/* ================================
+   ERRORS
+================================ */
+
+small {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #dc2626;
+}
+
+.dark-theme small {
+  color: #f87171;
+}
+
+/* ================================
+   BUTTON
+================================ */
+
+.send-btn {
+  width: 100%;
+  margin-top: 22px;
+  padding: 12px;
+  font-size: 16px;
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(18px);
+  animation: fadeIn 0.7s ease forwards;
+}
+
+.delay-1 { animation-delay: 0.15s; }
+.delay-2 { animation-delay: 0.3s; }
+
+.slide-up {
+  opacity: 0;
+  transform: translateY(30px);
+  animation: slideUp 0.75s ease forwards;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

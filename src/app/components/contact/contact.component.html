@@ -1,0 +1,103 @@
+<section class="contact-page">
+
+  <h2 class="page-title">{{ pageTitle }}</h2>
+  <p class="page-subtitle">{{ pageSubtitle }}</p>
+
+  <!-- CONTACT INFO -->
+  <div class="container mb-5">
+    <div class="row text-center info-row">
+
+      <div
+        class="col-md-4 info-box fade-in"
+        *ngFor="let info of contactInfo; let i = index"
+        [class.delay-1]="i === 1"
+        [class.delay-2]="i === 2">
+
+        <mat-icon>{{ info.icon }}</mat-icon>
+        <h4>{{ info.title }}</h4>
+        <p>{{ info.value }}</p>
+
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CONTACT FORM -->
+<div class="container">
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+
+      <div class="contact-card slide-up">
+
+        <form [formGroup]="contactForm">
+
+          <div class="row">
+
+            <!-- LEFT -->
+            <div class="col-md-6 form-group">
+              <label>Full Name</label>
+              <input class="form-control" formControlName="fullName" />
+              <small *ngIf="f['fullName']?.touched && f['fullName']?.invalid">
+                Name must be at least 3 characters
+              </small>
+
+              <label>Email</label>
+              <input class="form-control" formControlName="email" />
+              <small *ngIf="f['email']?.touched && f['email']?.invalid">
+                Enter a valid email address
+              </small>
+
+              <label>Mobile</label>
+              <input class="form-control" formControlName="mobile" />
+              <small *ngIf="f['mobile']?.touched && f['mobile']?.invalid">
+                Enter a valid Indian mobile number
+              </small>
+            </div>
+
+            <!-- RIGHT -->
+            <div class="col-md-6 form-group">
+              <label>Message</label>
+              <textarea
+                class="form-control message-box"
+                formControlName="message"></textarea>
+
+              <small *ngIf="f['message']?.touched && f['message']?.invalid">
+                Message must be at least 10 characters
+              </small>
+
+              <!-- ACTION BUTTONS -->
+              <div class="d-flex gap-3 mt-4">
+
+                <button
+                  mat-raised-button
+                  color="primary"
+                  type="button"
+                  (click)="sendWhatsApp()">
+                  <mat-icon>chat</mat-icon>
+                  WhatsApp
+                </button>
+
+                <button
+                  mat-raised-button
+                  color="accent"
+                  type="button"
+                  (click)="sendEmail()">
+                  <mat-icon>email</mat-icon>
+                  Email
+                </button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+</div>
+
+</section>

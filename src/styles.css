@@ -1,0 +1,82 @@
+/* ===========================
+   LIGHT THEME (DEFAULT)
+=========================== */
+/* :root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f8fafc;
+  --bg-card: #ffffff;
+
+  --text-primary: #111827;
+  --text-secondary: #4b5563;
+
+  --accent: #2563eb;
+  --border: #e5e7eb;
+} */
+
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f9fafb;
+  --bg-card: #ffffff;
+
+  --text-primary: #111827;
+  --text-secondary: #6b7280;
+
+  --border-color: #d1d5db;
+  --accent: #2563eb;
+}
+
+/* ===========================
+   DARK THEME
+=========================== */
+/* .dark-theme {
+  --bg-primary: #0b1220;
+  --bg-secondary: #0f172a;
+  --bg-card: #111827;
+
+  --text-primary: #e5e7eb;
+  --text-secondary: #9ca3af;
+
+  --accent: #3b82f6;
+  --border: #1f2937;
+} */
+
+.dark-theme {
+  --bg-primary: #0b1220;
+  --bg-secondary: #111827;
+  --bg-card: #0f172a;
+
+  --text-primary: #f9fafb;
+  --text-secondary: #9ca3af;
+
+  --border-color: #374151;
+  --accent: #3b82f6;
+}
+/* ===========================
+   GLOBAL APPLICATION STYLES
+=========================== */
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+section,
+.page-wrapper {
+  background: var(--bg-primary);
+}
+
+.card,
+.mat-mdc-card {
+  background: var(--bg-card) !important;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+/* Text Fix */
+h1, h2, h3, h4, h5 {
+  color: var(--text-primary);
+}
+
+p, li, span {
+  color: var(--text-secondary);
+}

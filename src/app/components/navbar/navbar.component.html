@@ -1,0 +1,85 @@
+<nav class="navbar navbar-expand-lg custom-navbar fixed-top">
+  <div class="container-fluid px-4">
+
+    <!-- BRAND -->
+    <a class="navbar-brand d-flex align-items-center gap-2" routerLink="/">
+      <mat-icon class="brand-icon">person</mat-icon>
+      <span class="brand-text">Indranil Mandal</span>
+    </a>
+
+    <!-- RIGHT CONTROLS -->
+    <div class="d-flex align-items-center gap-2">
+
+      <!-- THEME TOGGLE -->
+      <button
+        mat-icon-button
+        class="theme-toggle"
+        (click)="toggleTheme()"
+        aria-label="Toggle theme">
+        <mat-icon>{{ isDark ? 'light_mode' : 'dark_mode' }}</mat-icon>
+      </button>
+
+      <!-- MOBILE TOGGLER -->
+      <button
+        class="navbar-toggler"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#mainNavbar"
+        aria-controls="mainNavbar"
+        aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+    </div>
+
+    <!-- COLLAPSIBLE MENU -->
+    <div class="collapse navbar-collapse" id="mainNavbar">
+
+      <ul class="navbar-nav ms-auto nav-pills-custom">
+
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            routerLink="/"
+            routerLinkActive="active"
+            [routerLinkActiveOptions]="{ exact: true }">
+            Home
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/skills" routerLinkActive="active">
+            Skills
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/experience" routerLinkActive="active">
+            Experience
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/education" routerLinkActive="active">
+            Education
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" routerLink="/about" routerLinkActive="active">
+            About
+          </a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link contact-pill" routerLink="/contact">
+            Contact
+          </a>
+        </li>
+
+      </ul>
+    </div>
+
+  </div>
+</nav>

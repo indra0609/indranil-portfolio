@@ -1,0 +1,114 @@
+/* ================================
+   PAGE
+================================ */
+
+.education-page {
+  padding: 80px 16px;
+  background: var(--bg-primary);
+  transition: background 0.3s ease;
+}
+
+.page-title {
+  text-align: center;
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: var(--text-primary);
+}
+
+/* ================================
+   CARD
+================================ */
+
+.edu-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  max-width: 800px;
+  margin: 0 auto 30px;
+  padding: 26px;
+  background: var(--bg-card);
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.6s ease;
+}
+
+.dark-theme .edu-card {
+  box-shadow: 0 14px 36px rgba(0,0,0,0.55);
+}
+
+.edu-card.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ================================
+   ICON
+================================ */
+
+.edu-icon {
+  width: 48px;
+  height: 48px;
+  background: var(--bg-secondary);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.edu-icon mat-icon {
+  color: var(--accent);
+  font-size: 28px;
+}
+
+/* ================================
+   CONTENT
+================================ */
+
+.edu-content h3 {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+  color: var(--text-primary);
+}
+
+.institute {
+  color: var(--text-secondary);
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* ================================
+   META
+================================ */
+
+.edu-meta {
+  display: flex;
+  gap: 20px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.year {
+  color: var(--accent);
+}
+
+.score {
+  color: #16a34a;
+}
+
+.dark-theme .score {
+  color: #4ade80;
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 576px) {
+  .edu-card {
+    flex-direction: column;
+  }
+}

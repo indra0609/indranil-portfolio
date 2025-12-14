@@ -1,0 +1,114 @@
+/* ==============================
+   NAVBAR BASE
+================================ */
+.custom-navbar {
+  background: linear-gradient(180deg, #0b0f14, #0b0f14cc);
+  height: 90px;
+  padding: 0 8px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(10px);
+  z-index: 1050;
+}
+
+/* ==============================
+   BRAND
+================================ */
+.brand-text {
+  font-weight: 600;
+  font-size: 18px;
+  color: #ffffff;
+}
+
+.brand-icon {
+  font-size: 26px;
+  color: #ffffff;
+}
+
+/* ==============================
+   NAV PILLS
+================================ */
+.nav-pills-custom {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.nav-pills-custom .nav-link {
+  color: #e5e7eb;
+  padding: 8px 18px;
+  border-radius: 999px;
+  font-weight: 500;
+  background-color: rgba(255, 255, 255, 0.08);
+  transition: all 0.25s ease;
+}
+
+.nav-pills-custom .nav-link:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+}
+
+/* ACTIVE */
+.nav-pills-custom .nav-link.active {
+  background-color: #ffffff;
+  color: #0b0f14;
+  font-weight: 600;
+}
+
+/* CONTACT CTA */
+.contact-pill {
+  background-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+.contact-pill:hover {
+  background-color: #1e40af !important;
+}
+
+/* ==============================
+   THEME TOGGLE
+================================ */
+.theme-toggle {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 6px;
+  color: #ffffff;
+}
+
+.theme-toggle mat-icon {
+  font-size: 22px;
+}
+
+/* ==============================
+   BOOTSTRAP TOGGLER
+================================ */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* ==============================
+   MOBILE RESPONSIVE
+================================ */
+@media (max-width: 991px) {
+
+  .navbar-collapse {
+    background: #0b0f14;
+    margin-top: 12px;
+    padding: 20px 0;
+    border-radius: 18px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.6);
+  }
+
+  .nav-pills-custom {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .nav-link {
+    width: 100%;
+    text-align: center;
+  }
+}

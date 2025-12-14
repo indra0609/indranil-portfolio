@@ -1,0 +1,32 @@
+<section class="education-page">
+
+  <h2 class="page-title">Education</h2>
+
+  <div class="container">
+
+    <div
+      class="edu-card"
+      *ngFor="let edu of educationList">
+
+      <div class="edu-icon">
+        <mat-icon>school</mat-icon>
+      </div>
+
+      <div class="edu-content">
+        <h3>{{ edu.degree }}</h3>
+
+        <p class="institute">
+          {{ edu.institute }}
+        </p>
+
+        <div class="edu-meta">
+          <span class="year">{{ edu.year }}</span>
+          <span class="score">{{ edu.score }}</span>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>

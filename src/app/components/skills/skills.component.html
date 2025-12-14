@@ -1,0 +1,75 @@
+<section class="skills-page">
+
+  <!-- ===== SKILL TABS (NO FULL BACKGROUND) ===== -->
+  <div class="skills-tab-wrapper sticky-skill-tabs">
+    <mat-button-toggle-group
+      class="skills-tabs"
+      [value]="activeTab"
+      (change)="onTabChange($event.value)"
+      exclusive>
+
+      <mat-button-toggle value="backend">Backend</mat-button-toggle>
+      <mat-button-toggle value="frontend">Frontend</mat-button-toggle>
+      <mat-button-toggle value="tools">Tools</mat-button-toggle>
+      <mat-button-toggle value="others">Other</mat-button-toggle>
+
+    </mat-button-toggle-group>
+  </div>
+
+  <!-- ===== BACKEND ===== -->
+  <section id="backend" class="skill-section backend fade-up">
+    <h3>Backend (.NET & APIs)</h3>
+
+    <div class="skill-card" *ngFor="let s of backendSkills">
+      <div class="skill-header">
+        <span>{{ s.name }}</span>
+        <span>{{ s.years }} yrs · {{ s.level }}/10</span>
+      </div>
+      <div class="progress">
+        <div class="progress-fill" [style.width.%]="s.level * 10"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FRONTEND ===== -->
+  <section id="frontend" class="skill-section frontend fade-up">
+    <h3>Frontend</h3>
+
+    <div class="skill-card" *ngFor="let s of frontendSkills">
+      <div class="skill-header">
+        <span>{{ s.name }}</span>
+        <span>{{ s.years }} yrs · {{ s.level }}/10</span>
+      </div>
+      <div class="progress">
+        <div class="progress-fill" [style.width.%]="s.level * 10"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TOOLS ===== -->
+  <section id="tools" class="skill-section tools fade-up">
+    <h3>Tools & DevOps</h3>
+
+    <div class="skill-card" *ngFor="let s of toolSkills">
+      <div class="skill-header">
+        <span>{{ s.name }}</span>
+        <span>{{ s.years }} yrs · {{ s.level }}/10</span>
+      </div>
+      <div class="progress">
+        <div class="progress-fill" [style.width.%]="s.level * 10"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OTHER ===== -->
+  <section id="others" class="skill-section others fade-up">
+    <h3>Other Tools</h3>
+
+    <div class="pill-wrap">
+      <span class="other-pill" *ngFor="let o of otherSkills">
+        {{ o }}
+      </span>
+    </div>
+  </section>
+
+</section>

@@ -1,0 +1,58 @@
+<section class="hero">
+
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- LEFT -->
+      <div class="col-lg-6 hero-text reveal">
+
+        <div class="accent-line"></div>
+
+        <h1>{{ profile.name }}</h1>
+        <h2>{{ profile.role }}</h2>
+
+        <p class="hero-summary">
+          {{ profile.summary }}
+        </p>
+
+        <ul class="expertise">
+          <li *ngFor="let e of expertise">{{ e }}</li>
+        </ul>
+
+        <div class="hero-actions">
+          <button mat-flat-button color="primary" routerLink="/contact">
+            <mat-icon>mail</mat-icon>
+            Contact
+          </button>
+
+          <button mat-stroked-button color="primary" (click)="downloadResume()">
+            <mat-icon>download</mat-icon>
+            Resume
+          </button>
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="col-lg-6 text-center reveal">
+
+        <div class="image-frame">
+          <img
+            [src]="profile.image"
+            [alt]="profile.name"
+          />
+        </div>
+
+        <p class="location">
+          <mat-icon>location_on</mat-icon>
+          {{ profile.location }}
+        </p>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<router-outlet></router-outlet>
